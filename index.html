@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IG Quick Edit Templates</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <div class="hero">
+    <h1>Quick Edits — Trending Instagram Templates</h1>
+    <p>Upload your photo, choose a template, and preview the quick edit instantly.</p>
+
+    <input type="file" id="upload" accept="image/*">
+  </div>
+
+  <section class="preview-panel" id="previewPanel">
+    <div class="preview-card">
+      <div class="preview-badge">Preview</div>
+      <div class="preview-image-wrap">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80" alt="preview image" id="previewImage">
+      </div>
+      <div class="preview-details">
+        <div>
+          <h2 id="previewTitle">Neon Glow</h2>
+          <p id="previewSubtitle">Night Vibes — Glow aesthetic edit</p>
+        </div>
+        <div class="preview-labels">
+          <span class="label">Trending</span>
+          <span class="label">Quick Edit</span>
+        </div>
+      </div>
+      <div class="preview-actions">
+        <button id="openModalButton">Preview Large</button>
+        <button id="downloadButton">Download Edit</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal" id="previewModal" aria-hidden="true">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal">×</button>
+      <div class="modal-header">
+        <span>Large Preview</span>
+        <h2 id="modalTitle">Night Vibes</h2>
+        <p id="modalSubtitle">Glow aesthetic edit</p>
+      </div>
+      <div class="modal-image-wrap">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80" alt="large preview image" id="modalImage">
+      </div>
+    </div>
+  </div>
+
+  <div class="template-grid" id="templateGrid"></div>
+
+  <script src="../script.js/script.js"></script>
+
+</body>
+</html>
